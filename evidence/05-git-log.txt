@@ -1,0 +1,5 @@
+﻿63a5823 Dataset updates
+ceee90f Configure local DVC remote
+963eb5a Add raw data
+16190d3 Initialisation de Git et DVC - TP1
+

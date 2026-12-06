@@ -1,0 +1,12 @@
+﻿=== dvc push ===
+1 file pushed
+
+=== dvc pull ===
+Everything is up to date.
+
+=== remote files ===
+C:\Users\HP\Collections\Studies\S5 P2\MLOps\DVC\TP1\dvcstore\files
+C:\Users\HP\Collections\Studies\S5 P2\MLOps\DVC\TP1\dvcstore\files\md5
+C:\Users\HP\Collections\Studies\S5 P2\MLOps\DVC\TP1\dvcstore\files\md5\22
+C:\Users\HP\Collections\Studies\S5 P2\MLOps\DVC\TP1\dvcstore\files\md5\22\a1a2931c8370d3aeedd7183606fd7f
+

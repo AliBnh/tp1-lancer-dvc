@@ -1,0 +1,20 @@
+﻿=== Checkout V1 ===
+M       data\data.xml
+
+size=14445097
+outs:
+- md5: 22a1a2931c8370d3aeedd7183606fd7f
+  size: 14445097
+  hash: md5
+  path: data.xml
+
+=== Checkout V2 (63a5823) ===
+M       data\data.xml
+
+size=28890194
+outs:
+- md5: 079fbd15fa2c32c539c4c4e3675b514a
+  size: 28890194
+  hash: md5
+  path: data.xml
+
